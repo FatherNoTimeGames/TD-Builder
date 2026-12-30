@@ -7,7 +7,7 @@
 
 - [Mazing first](#mazing-first) covers construction, replacement and paused undo.
 - [Targeting in crowds](#targeting-in-crowds) covers hit rules, targeting priorities and manual aim.
-- [Final assault](#final-assault) explores the first victory and what triggers it.
+- [Final assault](#final-assault) covers spire charging and the proposed first victory.
 - [Run pacing](#run-pacing) covers continuous attacks and assault pacing.
 - [Darkness and difficulty](#darkness-and-difficulty) covers enemy count and health scaling.
 - [Spire and expansion](#spire-and-expansion) covers the objective and construction economy.
@@ -65,7 +65,9 @@
 
 **Provisional arc** · Early runs feel like endless survival. As players improve their layouts and [tower stats](#progression), they survive long enough to see the spire awaken and discover a final assault. Later attempts let them overcome it. Keep this as a pacing goal. No forced losses or minimum upgrade level have been agreed.
 
-**Next decision** · Should survival time alone trigger the awakening, or should expansion contribute? A fixed time makes progress comparable across runs but may reward staying small under the [difficulty rules](#darkness-and-difficulty). Letting expansion accelerate a clock could reward risk without requiring specific sites.
+**Working direction** · The spire charges over time and awakens at full charge, triggering the final assault. Reclaiming territory accelerates charging. A compact fortress can reach the finale through survival alone. Expansion trades [higher enemy health](#darkness-and-difficulty) for less time under escalating pressure, but also leaves fewer opportunities to earn gold before the assault.
+
+**Next decision** · If darkness returns, should the bonus track currently held land or the largest area held so far? Try preserving earned charge and adjusting only the rate to current territory. Compare the incentive to defend extensions against the risk of a slower recovery while enemy health stays high. Charge rates and run length remain open.
 
 **Proposed** · At awakening, stop ordinary spawns and send a finite last host down existing routes. Win by clearing it with the spire intact. This preserves the value of the maze and prevents indefinitely rerouting enemies from winning by itself. Test whether different layouts can win and whether players can identify a change worth making after defeat.
 
