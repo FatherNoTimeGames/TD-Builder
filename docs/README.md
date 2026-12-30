@@ -6,9 +6,9 @@
 **Phase** · Concept exploration, December 29, 2026
 
 - [Spire and expansion](#spire-and-expansion) covers the objective and construction economy.
-- [Progression](#progression) covers the next decision about permanent unlocks.
+- [Progression](#progression) covers landmark rewards and the next decision about repeat visits.
 - [Discovery](#discovery) remains open.
-- [Paper test](#paper-test) proposes a way to compare options.
+- [Paper test](#paper-test) compares discovery timing.
 
 **Confirmed process** · Discuss one major decision at a time. Keep the workload feasible for one developer creating the art. Implementation requires an explicit go-ahead.
 
@@ -29,13 +29,15 @@
 
 ## Progression
 
-**Confirmed direction** · Some progress persists between runs, giving players something to carry forward after the spire falls.
+**Confirmed direction** · Progress carries across runs. A landmark choice buffs the build as a whole for the current run. Its associated tower has a distinct function. They may share a theme, but the buff should work without purchasing that tower.
 
-**Provisional** · Each landmark offers three ways to specialize the current build. Each option has a corresponding tower that could become available in future runs. The aim is to connect lasting discoveries to the places players reach.
+**Provisional** · Each landmark offers three buffs, each paired with a permanent tower unlock. In the preferred standard mode, every previously unlocked tower is available to purchase with gold from the start of each run. This gives players freedom to plan a layout around any tower they have earned.
 
-**Next decision** · Should selecting a specialization determine the permanent unlock? Alternatives include a separate blueprint choice or unlocking the whole set on contact. A linked choice gives each specialization a clear identity but may encourage players to weaken a promising run to complete their collection.
+**Next decision** · On a later run, should all three buffs remain freely selectable even when the player owns the associated tower? Keeping every choice available preserves the landmark's tactical value. Showing unlock status separately helps players distinguish the current benefit from the permanent reward.
 
-**Open** · When the tower first becomes usable, how unlocked towers enter future runs, and what repeat visits offer. Consider shared tower bases and effects to limit the art and balance workload.
+**Open** · When does a newly unlocked tower first become purchasable? Could the desire to complete the collection outweigh choosing a useful buff?
+
+**Deferred** · Optional modes could offer randomized tower drafts, either alone or alongside a limited starting loadout. No additional modes are committed for release.
 
 ## Discovery
 
