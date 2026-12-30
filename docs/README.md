@@ -7,12 +7,13 @@
 
 - [Mazing first](#mazing-first) covers construction, replacement and paused undo.
 - [Targeting in crowds](#targeting-in-crowds) covers hit rules, targeting priorities and manual aim.
+- [Final assault](#final-assault) explores the first victory and what triggers it.
 - [Run pacing](#run-pacing) covers continuous attacks and assault pacing.
 - [Darkness and difficulty](#darkness-and-difficulty) covers enemy count and health scaling.
 - [Spire and expansion](#spire-and-expansion) covers the objective and construction economy.
 - [Isometric scale](#isometric-scale) covers the current art experiment.
 - [Landmarks and breaches](#landmarks-and-breaches) covers integrated sites and blocked enemies.
-- [Progression](#progression) covers landmark rewards.
+- [Progression](#progression) covers permanent tower stats and landmark rewards.
 - [Discovery](#discovery) covers landmark visibility and open enemy arrival rules.
 - [Paper test](#paper-test) compares discovery timing later.
 
@@ -40,7 +41,7 @@
 
 **Confirmed paused undo** · Until play resumes, undo construction performed during the current pause for its full value. Restore the previous structure and gold balance when undoing a replacement. Earlier purchases remain subject to normal sale rules.
 
-**Next decision** · When do paused edits affect [darkness and difficulty](#darkness-and-difficulty) and [landmark rewards](#progression)? Proposed approach is to preview the new layout, route and coverage boundary while paused, then reveal hidden terrain and apply progression once to the final layout on resume. This prevents free scouting, collecting an unlock through a temporary connection or raising enemy health with a discarded plan.
+**Open** · When do paused edits affect [darkness and difficulty](#darkness-and-difficulty) and [landmark rewards](#progression)? Proposed approach is to preview the new layout, route and coverage boundary while paused, then reveal hidden terrain and apply progression once to the final layout on resume. This prevents free scouting, collecting an unlock through a temporary connection or raising enemy health with a discarded plan.
 
 ## Targeting in crowds
 
@@ -57,6 +58,16 @@
 **Proposed** · Default to First (least route distance remaining to the spire). Display the firing line or blast circle during aiming.
 
 **Future check** · Send a lone enemy outside the marked zone followed by a group inside it. Verify the tower saves its shot for the group and retains the order after firing.
+
+## Final assault
+
+**Confirmed goal** · Several distinct defenses should be able to win. Avoid mandatory tower combinations, specific landmark rolls or a single required counter.
+
+**Provisional arc** · Early runs feel like endless survival. As players improve their layouts and [tower stats](#progression), they survive long enough to see the spire awaken and discover a final assault. Later attempts let them overcome it. Keep this as a pacing goal. No forced losses or minimum upgrade level have been agreed.
+
+**Next decision** · Should survival time alone trigger the awakening, or should expansion contribute? A fixed time makes progress comparable across runs but may reward staying small under the [difficulty rules](#darkness-and-difficulty). Letting expansion accelerate a clock could reward risk without requiring specific sites.
+
+**Proposed** · At awakening, stop ordinary spawns and send a finite last host down existing routes. Win by clearing it with the spire intact. This preserves the value of the maze and prevents indefinitely rerouting enemies from winning by itself. Test whether different layouts can win and whether players can identify a change worth making after defeat.
 
 ## Run pacing
 
@@ -115,7 +126,7 @@
 
 ## Progression
 
-**Confirmed direction** · Progress carries across runs. A landmark choice buffs the build as a whole for the current run. Its associated tower has a distinct function. They may share a theme, but the buff should work without purchasing that tower.
+**Confirmed direction** · Players can permanently improve stats across all towers between runs. The stats, costs and limits remain open. A landmark choice buffs the build as a whole for the current run. Its associated tower has a distinct function. They may share a theme, but the buff should work without purchasing that tower.
 
 **Provisional** · Each landmark offers three buffs, each paired with a permanent tower unlock. In the preferred standard mode, every previously unlocked tower is available to purchase with gold from the start of each run. This gives players freedom to plan a layout around any tower they have earned.
 
