@@ -5,7 +5,7 @@
 **Milestone** · Find the core loop  
 **Phase** · Concept exploration, December 30, 2026
 
-- [Mazing first](#mazing-first) covers construction during combat and the next decision about selling towers.
+- [Mazing first](#mazing-first) covers construction during combat and structure replacement.
 - [Targeting in crowds](#targeting-in-crowds) covers hit rules, targeting priorities and manual aim.
 - [Run pacing](#run-pacing) covers continuous attacks and assault pacing.
 - [Darkness and difficulty](#darkness-and-difficulty) covers enemy count and health scaling.
@@ -26,17 +26,19 @@
 
 **Proposed paper test** · Can a player make one tower more effective by changing the route with the same wall budget? Use one entrance, one spire, one basic tower and identical walkers. Hold enemy health and count fixed for the comparison. Compare a long detour outside tower range with a shorter bend that brings enemies through range twice. Advance if the player can predict which layout earns more shots and improve a layout after watching it.
 
-**Confirmed placement** · Walls and towers both obstruct movement and use the same placement grid. A tower can go directly on a valid empty tile or replace a wall on that tile with the wall's full gold cost credited toward the purchase. This lets players invest in a maze early and add firepower without dismantling it. Prices remain open.
+**Confirmed placement** · Walls and towers both obstruct movement and use the same placement grid. A tower can go directly on a valid empty tile or replace a wall on that tile with the wall's full gold cost credited toward the purchase. The tower becomes the sole structure on that tile. No wall remains underneath. This lets players invest in a maze early and add firepower without dismantling it. Prices remain open.
 
-**Provisional movement** · Treat each occupied tile as blocked to preserve routes on tower upgrades. Use four-directional paths with smooth turns inside walkable space. Allow some overlap subject to the [crowd tests](#targeting-in-crowds). Crowd density remains open.
+**Provisional movement** · Treat each occupied tile as blocked to preserve routes during replacements. Use four-directional paths with smooth turns inside walkable space. Allow some overlap subject to the [crowd tests](#targeting-in-crowds). Crowd density remains open.
 
 **Provisional** · Preview the new route before placement. For this test only, reject placements that leave any active enemy or entrance without a path to the spire. Revisit [breaches](#landmarks-and-breaches) after the open-route test.
 
-**Confirmed construction during combat** · Construction is instantaneous. An enemy blocks placement on its own tile only. Affected enemies immediately recalculate their routes, even if they must turn around. Selling returns a fraction of the original cost. The loss makes repeated rerouting expensive while keeping emergency changes available. Wall credit applies separately when upgrading in place.
+**Confirmed construction during combat** · Construction is instantaneous. An enemy blocks placement on its own tile only. Affected enemies immediately recalculate their routes, even if they must turn around. Selling returns a fraction of the original cost. The loss makes repeated rerouting expensive while keeping emergency changes available. The wall-to-tower credit is the exception described under confirmed placement.
 
 **Balance check** · Alternate between two open corridors. Compare gold earned during each detour with the cost of selling and rebuilding the blocking wall. The refund percentage remains open.
 
-**Next decision** · Should selling a tower clear its tile or let the player keep a wall? If keeping a wall, apply the refund percentage only to the difference between the tower and wall prices. For consistent resale value, count the original wall payment once when calculating the total invested in an upgraded tower.
+**Proposed** · Sell clears the tile. One Replace action could exchange a tower for a new wall or a different tower in a single step. Keeping the tile occupied throughout avoids a temporary opening in the maze.
+
+**Open** · Should tower replacements use ordinary resale value toward the new purchase? Show the net cost or refund before confirmation. Full undo for purchases made during pause is a separate, undecided proposal.
 
 ## Targeting in crowds
 
