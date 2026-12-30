@@ -6,7 +6,8 @@
 **Phase** · Concept exploration, December 29, 2026
 
 - [Spire and expansion](#spire-and-expansion) covers the objective and construction economy.
-- [Progression](#progression) covers landmark rewards and the next decision about repeat visits.
+- [Landmarks and breaches](#landmarks-and-breaches) covers the latest direction and the next decision about blocked enemies.
+- [Progression](#progression) covers landmark rewards.
 - [Discovery](#discovery) remains open.
 - [Paper test](#paper-test) compares discovery timing.
 
@@ -25,7 +26,19 @@
 
 **Provisional** · Autonomous combat, limited vertical growth and compounding choices within a run. The dark fantasy pixel art experiment uses 32×32 pieces on a 32×16 isometric footprint. Check readability before producing a full set.
 
-**Open** · How does the player afford the first defense before earning gold? What happens when the last route to the spire closes? Building damage and enemy entry points remain undecided.
+**Open** · How does the player afford the first defense before earning gold? Damage values, repair rules and enemy entry points remain undecided.
+
+## Landmarks and breaches
+
+**Confirmed starting direction** · A reached landmark becomes a visually distinct part of the fortress for that run. Keeping it on the map lets the player see where the fortress has expanded.
+
+**Provisional** · The landmark's [build-wide buff](#progression) requires a continuous physical connection to the spire. Enemies follow an open path to the spire, even on a long detour. Only enemies with no route attack buildings. This lets players steer attackers and makes sealing a route a deliberate risk.
+
+**Proposed** · If the last connection breaks, leave the landmark in place and suspend its buff. Restore the same buff automatically on reconnection. A permanent tower unlock survives disconnection.
+
+**Next decision** · Which structure should blocked enemies attack? Compare the nearest obstruction, the route requiring the fewest structures to break and the fastest predicted breach including travel and durability. Check whether a player can predict the target before placing the final wall.
+
+**Known risk** · If players always leave one winding route open, connections may rarely be threatened. Test whether the gold spent on long detours already balances their benefit before adding exceptions.
 
 ## Progression
 
@@ -33,7 +46,7 @@
 
 **Provisional** · Each landmark offers three buffs, each paired with a permanent tower unlock. In the preferred standard mode, every previously unlocked tower is available to purchase with gold from the start of each run. This gives players freedom to plan a layout around any tower they have earned.
 
-**Next decision** · On a later run, should all three buffs remain freely selectable even when the player owns the associated tower? Keeping every choice available preserves the landmark's tactical value. Showing unlock status separately helps players distinguish the current benefit from the permanent reward.
+**Open** · On a later run, should all three buffs remain freely selectable even when the player owns the associated tower? Keeping every choice available preserves the landmark's tactical value. Showing unlock status separately helps players distinguish the current benefit from the permanent reward.
 
 **Open** · When does a newly unlocked tower first become purchasable? Could the desire to complete the collection outweigh choosing a useful buff?
 
