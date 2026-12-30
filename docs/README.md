@@ -32,6 +32,8 @@
 
 **Provisional** · Preview the new route before placement. For this test only, reject placements that leave any active enemy or entrance without a path to the spire. Revisit [breaches](#landmarks-and-breaches) after the open-route test.
 
+**Next decision** · During an assault, may a new wall force enemies already in a corridor to turn around? Compare unrestricted rerouting with limiting construction near active enemies. Test whether repeatedly switching between two open paths makes stalling more rewarding than building a good maze.
+
 ## Targeting in crowds
 
 **Confirmed requirement** · A single-target shot can damage only its chosen enemy, even when several enemies share a position. Piercing must remain reliable in crowds.
@@ -42,9 +44,11 @@
 
 **Confirmed targeting** · Towers have configurable target priorities. Exclude automatic searches for the highest hit count or densest cluster. Piercing and area-of-effect towers also support manual aim, leaving the choice of firing line or impact point to the player.
 
-**Proposed** · Start with First (least route distance remaining to the spire) as the default. In manual aim, show the actual firing line for piercing shots or the blast circle for area attacks. Keep the aim until changed or cleared and fire automatically when an enemy enters the marked area. Hold fire when empty. This lets a player set up a choke point once and return to building.
+**Confirmed for the first test** · Manual aim is a standing order. A piercing tower watches its assigned line and an area tower watches its assigned impact zone. When ready, the tower fires automatically if a valid enemy is inside. Otherwise it holds fire, even if another target is in range. This preserves the shot for the chosen approach. The order lasts until the player changes or clears it.
 
-**Next decision** · Is manual aim a standing order or a one-shot override? Test with a lone enemy leaving a bend while a group approaches the designated line. A standing order preserves the setup but can let stragglers through.
+**Proposed** · Default to First (least route distance remaining to the spire). Display the firing line or blast circle during aiming.
+
+**Future check** · Send a lone enemy outside the marked zone followed by a group inside it. Verify the tower saves its shot for the group and retains the order after firing.
 
 ## Run pacing
 
