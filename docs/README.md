@@ -5,7 +5,8 @@
 **Milestone** · Find the core loop  
 **Phase** · Concept exploration, December 30, 2026
 
-- [Mazing first](#mazing-first) covers the current design priority and next question.
+- [Mazing first](#mazing-first) covers the current priority and movement proposal.
+- [Targeting in crowds](#targeting-in-crowds) covers hit rules and the next firing decision.
 - [Run pacing](#run-pacing) covers continuous attacks and assault pacing.
 - [Darkness and difficulty](#darkness-and-difficulty) covers enemy count and health scaling.
 - [Spire and expansion](#spire-and-expansion) covers the objective and construction economy.
@@ -27,9 +28,19 @@
 
 **Confirmed placement** · Walls and towers both obstruct movement and use the same placement grid. A tower can go directly on a valid empty tile or replace a wall on that tile with the wall's gold cost credited toward the purchase. This lets players invest in a maze early and add firepower without dismantling it. Prices remain open.
 
-**Next decision** · Does movement treat the whole occupied tile as blocked or follow the narrower wall geometry? Whole-tile blocking preserves the route when a tower replaces a wall. Narrow collision could let enemies use space inside the tile and require rerouting on upgrade.
+**Provisional movement** · Treat each occupied tile as blocked to preserve routes on tower upgrades. Use four-directional paths with smooth turns inside walkable space. Allow some overlap subject to the [crowd tests](#targeting-in-crowds). Crowd density remains open.
 
 **Provisional** · Preview the new route before placement. For this test only, reject placements that leave any active enemy or entrance without a path to the spire. Revisit [breaches](#landmarks-and-breaches) after the open-route test.
+
+## Targeting in crowds
+
+**Confirmed requirement** · A single-target shot can damage only its chosen enemy, even when several enemies share a position. Piercing must remain reliable in crowds.
+
+**Proposed** · Judge piercing along the shot's straight path on the ground. Count distinct enemies in travel order, with a stable tie-break for coincident enemies. Each enemy takes damage at most once from that bolt. Check the whole distance travelled between updates so fast bolts cannot skip targets. Use a total hit limit per bolt to bound the benefit of dense stacks.
+
+**Future checks** · Stack five enemies at one point. A single-target shot should damage only the selected one. A three-hit bolt should hit three distinct enemies once each, even across multiple updates. Repeat at a bend with an enemy outside the line and at accelerated game speed. No implementation or tests yet.
+
+**Next decision** · Should a piercing tower aim at the enemy closest to reaching the spire or prefer a line through more enemies? Compare the value of deliberate corridor placement against automatic crowd targeting.
 
 ## Run pacing
 
