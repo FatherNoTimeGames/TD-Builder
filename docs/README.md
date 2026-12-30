@@ -3,18 +3,25 @@
 ## Status and index
 
 **Milestone** · Find the core loop  
-**Phase** · Concept exploration, December 29, 2026
+**Phase** · Concept exploration, December 30, 2026
 
+- [Run pacing](#run-pacing) records the latest play direction.
 - [Spire and expansion](#spire-and-expansion) covers the objective and construction economy.
-- [Isometric scale](#isometric-scale) covers the current art experiment and next placement question.
+- [Isometric scale](#isometric-scale) covers the current art experiment.
 - [Landmarks and breaches](#landmarks-and-breaches) covers integrated sites and blocked enemies.
 - [Progression](#progression) covers landmark rewards.
-- [Discovery](#discovery) remains open.
+- [Discovery](#discovery) covers the fog proposal and next question about enemy arrival.
 - [Paper test](#paper-test) compares discovery timing.
 
 **Confirmed process** · Discuss one major decision at a time. Keep the workload feasible for one developer creating the art. Implementation requires an explicit go-ahead.
 
 **Known risk** · Untested. If the shortest connection always pays off, the player may build narrow paths to rewards without thinking about defense.
+
+## Run pacing
+
+**Confirmed for exploration** · Ordinary enemies keep arriving between increasingly intense assaults. Quieter stretches give the player room to expand while kills still bring in gold. The player can build during combat and pause freely to plan and place structures.
+
+**Deferred** · A full day and night cycle. The current construction and gold systems give the player little reason to need a separate phase for economic or building tasks. Revisit only if the play experience warrants it.
 
 ## Spire and expansion
 
@@ -37,7 +44,7 @@
 
 **Wall study** · The green block represents ground with a temporary color. The centered wall spans the tile. The mockup leaves foundation requirements and the terrain palette undecided.
 
-**Next decision** · Does a narrow wall reserve the entire cell or can another piece share the remaining space? Tower mounting remains open.
+**Open** · Does a narrow wall reserve the entire cell or can another piece share the remaining space? Tower mounting remains open.
 
 **Suggested art check** · Use the same ground anchor for both tower heights. Place an enemy on the path immediately behind each tower and check visibility at gameplay zoom.
 
@@ -67,11 +74,13 @@
 
 ## Discovery
 
-**Open** · How much does the player know before committing to a direction?
+**Provisional** · Enemies emerge from black fog. Around distant landmarks, the fog thins in a circle so players can pick a direction to expand without managing a scout. This replaces the bird or drone proposal for now.
 
-- Reveal sites and effects immediately for advance planning.
-- Unlock an automatic scout such as a bird or drone during expansion for surprise and adaptation.
-- Show landmarks and broad themes early, then reveal exact effects before the player commits to a long extension.
+**Proposed** · Show the landmark silhouette through the haze while keeping passing enemies hidden until they enter fortress vision. A visible landmark offers a destination without acting as a free lookout.
+
+**Next decision** · Does the fog conceal enemies travelling from farther away, determine where they spawn, or contain specific entrances? Compare what happens when a narrow extension reaches a landmark. Moving the spawn boundary with every wall could shorten warning time or change the direction of an assault.
+
+**Open** · What clears fog, how long visibility lasts and when players learn the landmark's exact choices.
 
 ## Paper test
 
