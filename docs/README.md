@@ -5,18 +5,29 @@
 **Milestone** · Find the core loop  
 **Phase** · Concept exploration, December 30, 2026
 
+- [Mazing first](#mazing-first) covers the current design priority and next question.
 - [Run pacing](#run-pacing) covers continuous attacks and assault pacing.
-- [Darkness and difficulty](#darkness-and-difficulty) covers the latest direction and how to measure expansion.
+- [Darkness and difficulty](#darkness-and-difficulty) covers enemy count and health scaling.
 - [Spire and expansion](#spire-and-expansion) covers the objective and construction economy.
 - [Isometric scale](#isometric-scale) covers the current art experiment.
 - [Landmarks and breaches](#landmarks-and-breaches) covers integrated sites and blocked enemies.
 - [Progression](#progression) covers landmark rewards.
 - [Discovery](#discovery) covers landmark visibility and open enemy arrival rules.
-- [Paper test](#paper-test) compares discovery timing.
+- [Paper test](#paper-test) compares discovery timing later.
 
 **Confirmed process** · Discuss one major decision at a time. Keep the workload feasible for one developer creating the art. Implementation requires an explicit go-ahead.
 
 **Known risk** · Untested. If the shortest connection always pays off, the player may build narrow paths to rewards without thinking about defense.
+
+## Mazing first
+
+**Confirmed priority** · Establish classic maze building and automatic tower fire before balancing sealed routes or adding support enemies. Keep the enemy predictable so the player can see how layout affects the outcome.
+
+**Proposed paper test** · Can a player make one tower more effective by changing the route with the same wall budget? Use one entrance, one spire, one basic tower and identical walkers. Hold enemy health and count fixed for the comparison. Compare a long detour outside tower range with a shorter bend that brings enemies through range twice. Advance if the player can predict which layout earns more shots and improve a layout after watching it.
+
+**Next decision** · For this test, should both towers and walls block movement? If both block, a tower can anchor a bend and the wall price must justify using plain walls. If only walls block, define where a tower can stand and whether enemies can walk through it.
+
+**Provisional** · Preview the new route before placement. For this test only, reject placements that leave any active enemy or entrance without a path to the spire. Revisit [breaches](#landmarks-and-breaches) after the open-route test.
 
 ## Run pacing
 
@@ -28,9 +39,13 @@
 
 **Confirmed for exploration** · Darkness can reclaim territory when the fortress loses coverage. Pushing back more darkness makes enemies harder. That increase persists for the rest of the run even if the fog returns. The player must weigh the benefits of reaching a landmark against the lasting danger of expansion.
 
-**Next decision** · How should expansion count? The proposed measure is the largest area the fortress has kept clear at one time. Count overlapping coverage once and exclude the faint visibility around distant landmarks. This allows repairs without repeatedly raising difficulty. The alternative counts every distinct tile ever cleared, so moving into new territory after a loss can increase danger even before the fortress regains its previous size.
+**Confirmed starting rule** · Elapsed time increases enemy numbers during [continuous attacks and assaults](#run-pacing). Expansion increases enemy health. Keep other enemy stats and behavior stable initially so each source of difficulty is easy to read.
 
-**Open** · How does expansion interact with [periodic assaults](#run-pacing)? Test whether staying small to accumulate gold is too effective and whether losing both visibility and a landmark buff makes recovery too difficult. Enemy spawn locations and the exact changes to enemy strength are undecided.
+**Deferred possibilities** · Enemies that boost nearby allies' health or speed, or heal them. Evaluate only after the maze works with ordinary enemies.
+
+**Open** · How should expansion count? The proposed measure is the largest area the fortress has kept clear at one time. Count overlapping coverage once and exclude the faint visibility around distant landmarks. This allows repairs without repeatedly raising difficulty. The alternative counts every distinct tile ever cleared, so moving into new territory after a loss can increase danger even before the fortress regains its previous size.
+
+**Open** · Tune both curves after testing routes. Check whether staying small to accumulate gold is too effective and whether losing both visibility and a landmark buff makes recovery too difficult.
 
 ## Spire and expansion
 
@@ -65,7 +80,7 @@
 
 **Proposed** · If the last connection breaks, leave the landmark in place and suspend its buff. Restore the same buff automatically on reconnection. A permanent tower unlock survives disconnection.
 
-**Open** · Which structure should blocked enemies attack? Compare the nearest obstruction, the route requiring the fewest structures to break and the fastest predicted breach including travel and durability. Check whether a player can predict the target before placing the final wall.
+**Deferred** · Which structure should blocked enemies attack? Compare the nearest obstruction, the route requiring the fewest structures to break and the fastest predicted breach including travel and durability. Check whether a player can predict the target before placing the final wall.
 
 **Known risk** · If players always leave one winding route open, connections may rarely be threatened. Test whether the gold spent on long detours already balances their benefit before adding exceptions.
 
@@ -93,7 +108,7 @@
 
 ## Paper test
 
-**Proposed** · Does discovery timing change how the player weighs a landmark against the enemy route?
+**Deferred until after the maze test** · Does discovery timing change how the player weighs a landmark against the enemy route?
 
 Mark a spire, an approaching group and two sites on a grid. One short extension diverts the group away from existing weapons. A longer extension keeps enemies in range. Try the same board with full information and with staged reveals. Ask when the player chose a destination and why.
 
