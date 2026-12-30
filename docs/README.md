@@ -5,12 +5,13 @@
 **Milestone** · Find the core loop  
 **Phase** · Concept exploration, December 30, 2026
 
-- [Run pacing](#run-pacing) records the latest play direction.
+- [Run pacing](#run-pacing) covers continuous attacks and assault pacing.
+- [Darkness and difficulty](#darkness-and-difficulty) covers the latest direction and how to measure expansion.
 - [Spire and expansion](#spire-and-expansion) covers the objective and construction economy.
 - [Isometric scale](#isometric-scale) covers the current art experiment.
 - [Landmarks and breaches](#landmarks-and-breaches) covers integrated sites and blocked enemies.
 - [Progression](#progression) covers landmark rewards.
-- [Discovery](#discovery) covers the fog proposal and next question about enemy arrival.
+- [Discovery](#discovery) covers landmark visibility and open enemy arrival rules.
 - [Paper test](#paper-test) compares discovery timing.
 
 **Confirmed process** · Discuss one major decision at a time. Keep the workload feasible for one developer creating the art. Implementation requires an explicit go-ahead.
@@ -22,6 +23,14 @@
 **Confirmed for exploration** · Ordinary enemies keep arriving between increasingly intense assaults. Quieter stretches give the player room to expand while kills still bring in gold. The player can build during combat and pause freely to plan and place structures.
 
 **Deferred** · A full day and night cycle. The current construction and gold systems give the player little reason to need a separate phase for economic or building tasks. Revisit only if the play experience warrants it.
+
+## Darkness and difficulty
+
+**Confirmed for exploration** · Darkness can reclaim territory when the fortress loses coverage. Pushing back more darkness makes enemies harder. That increase persists for the rest of the run even if the fog returns. The player must weigh the benefits of reaching a landmark against the lasting danger of expansion.
+
+**Next decision** · How should expansion count? The proposed measure is the largest area the fortress has kept clear at one time. Count overlapping coverage once and exclude the faint visibility around distant landmarks. This allows repairs without repeatedly raising difficulty. The alternative counts every distinct tile ever cleared, so moving into new territory after a loss can increase danger even before the fortress regains its previous size.
+
+**Open** · How does expansion interact with [periodic assaults](#run-pacing)? Test whether staying small to accumulate gold is too effective and whether losing both visibility and a landmark buff makes recovery too difficult. Enemy spawn locations and the exact changes to enemy strength are undecided.
 
 ## Spire and expansion
 
@@ -78,9 +87,9 @@
 
 **Proposed** · Show the landmark silhouette through the haze while keeping passing enemies hidden until they enter fortress vision. A visible landmark offers a destination without acting as a free lookout.
 
-**Next decision** · Does the fog conceal enemies travelling from farther away, determine where they spawn, or contain specific entrances? Compare what happens when a narrow extension reaches a landmark. Moving the spawn boundary with every wall could shorten warning time or change the direction of an assault.
+**Open** · Does the fog conceal enemies travelling from farther away, determine where they spawn, or contain specific entrances? Compare what happens when a narrow extension reaches a landmark. Moving the spawn boundary with every wall could shorten warning time or change the direction of an assault.
 
-**Open** · What clears fog, how long visibility lasts and when players learn the landmark's exact choices.
+**Open** · Which structures clear fog, how quickly darkness returns after coverage is lost and when players learn the landmark's exact choices.
 
 ## Paper test
 
