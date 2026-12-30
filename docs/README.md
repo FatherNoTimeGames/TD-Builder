@@ -35,6 +35,8 @@
 
 **Provisional** · Replace the 32×32 experiment with a 64×64 placement template. Working interpretation at 2:1 projection is a 64×32 ground diamond plus up to 32 pixels of vertical rise for a full foundation. Walls and smaller bases may use only part of that area. Tower heights of 64 or 128 pixels are candidates. Whether those heights include the base and projected top is open.
 
+**Wall study** · The green block represents ground with a temporary color. The centered wall spans the tile. The mockup leaves foundation requirements and the terrain palette undecided.
+
 **Next decision** · Does a narrow wall reserve the entire cell or can another piece share the remaining space? Tower mounting remains open.
 
 **Suggested art check** · Use the same ground anchor for both tower heights. Place an enemy on the path immediately behind each tower and check visibility at gameplay zoom.
