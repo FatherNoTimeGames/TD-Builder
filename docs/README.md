@@ -5,7 +5,7 @@
 **Milestone** · Find the core loop  
 **Phase** · Concept exploration, December 30, 2026
 
-- [Mazing first](#mazing-first) covers construction during combat and structure replacement.
+- [Mazing first](#mazing-first) covers construction, replacement and paused undo.
 - [Targeting in crowds](#targeting-in-crowds) covers hit rules, targeting priorities and manual aim.
 - [Run pacing](#run-pacing) covers continuous attacks and assault pacing.
 - [Darkness and difficulty](#darkness-and-difficulty) covers enemy count and health scaling.
@@ -34,11 +34,13 @@
 
 **Confirmed construction during combat** · Construction is instantaneous. An enemy blocks placement on its own tile only. Affected enemies immediately recalculate their routes, even if they must turn around. Selling returns a fraction of the original cost. The loss makes repeated rerouting expensive while keeping emergency changes available. The wall-to-tower credit is the exception described under confirmed placement.
 
-**Balance check** · Alternate between two open corridors. Compare gold earned during each detour with the cost of selling and rebuilding the blocking wall. The refund percentage remains open.
+**Balance check** · Alternate between two open corridors. Compare gold earned during each detour with the cost of selling and rebuilding the blocking wall. Use the initial resale rate below and revisit it after playtesting.
 
-**Proposed** · Sell clears the tile. One Replace action could exchange a tower for a new wall or a different tower in a single step. Keeping the tile occupied throughout avoids a temporary opening in the maze.
+**Confirmed for playtesting** · Sell clears the tile and returns 75% of the structure's price. Replace swaps structures without opening the route. A tower can be replaced by a wall or another tower. Credit its normal resale value toward the new price and return any excess as gold. Display the net change before the swap. The full wall credit described above still applies when replacing a wall with a tower.
 
-**Open** · Should tower replacements use ordinary resale value toward the new purchase? Show the net cost or refund before confirmation. Full undo for purchases made during pause is a separate, undecided proposal.
+**Confirmed paused undo** · Until play resumes, undo construction performed during the current pause for its full value. Restore the previous structure and gold balance when undoing a replacement. Earlier purchases remain subject to normal sale rules.
+
+**Next decision** · When do paused edits affect [darkness and difficulty](#darkness-and-difficulty) and [landmark rewards](#progression)? Proposed approach is to preview the new layout, route and coverage boundary while paused, then reveal hidden terrain and apply progression once to the final layout on resume. This prevents free scouting, collecting an unlock through a temporary connection or raising enemy health with a discarded plan.
 
 ## Targeting in crowds
 
