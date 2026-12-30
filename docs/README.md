@@ -25,7 +25,9 @@
 
 **Proposed paper test** · Can a player make one tower more effective by changing the route with the same wall budget? Use one entrance, one spire, one basic tower and identical walkers. Hold enemy health and count fixed for the comparison. Compare a long detour outside tower range with a shorter bend that brings enemies through range twice. Advance if the player can predict which layout earns more shots and improve a layout after watching it.
 
-**Next decision** · For this test, should both towers and walls block movement? If both block, a tower can anchor a bend and the wall price must justify using plain walls. If only walls block, define where a tower can stand and whether enemies can walk through it.
+**Confirmed placement** · Walls and towers both obstruct movement and use the same placement grid. A tower can go directly on a valid empty tile or replace a wall on that tile with the wall's gold cost credited toward the purchase. This lets players invest in a maze early and add firepower without dismantling it. Prices remain open.
+
+**Next decision** · Does movement treat the whole occupied tile as blocked or follow the narrower wall geometry? Whole-tile blocking preserves the route when a tower replaces a wall. Narrow collision could let enemies use space inside the tile and require rerouting on upgrade.
 
 **Provisional** · Preview the new route before placement. For this test only, reject placements that leave any active enemy or entrance without a path to the spire. Revisit [breaches](#landmarks-and-breaches) after the open-route test.
 
@@ -64,11 +66,11 @@
 
 **Confirmed direction** · Isometric dark fantasy pixel art. Explore a larger scale for more detail before committing to a full asset set.
 
-**Provisional** · Replace the 32×32 experiment with a 64×64 placement template. Working interpretation at 2:1 projection is a 64×32 ground diamond plus up to 32 pixels of vertical rise for a full foundation. Walls and smaller bases may use only part of that area. Tower heights of 64 or 128 pixels are candidates. Whether those heights include the base and projected top is open.
+**Provisional art study** · One 32×32 ground tile projects to a 64×32 diamond using the current convention. One 8×8 wall piece projects to a 16×8 diamond before adding vertical height. A default straight wall spans the center in one direction and can adapt to connecting neighbors. Pieces are visual subdivisions of one [placement](#mazing-first). Tower heights and final sprite sizes remain open.
+
+**Centering check** · Four pieces span a straight tile. Center the strip across ground coordinates 12–20, leaving 12 on each side. An 8-unit grid anchored at the tile corner has no centered row. For a turn, try a centered 8×8 core with 12-unit arms to the relevant edge midpoints, or use a 16×16 post with one 8×8 piece on each connected side. These are art options only.
 
 **Wall study** · The green block represents ground with a temporary color. The centered wall spans the tile. The mockup leaves foundation requirements and the terrain palette undecided.
-
-**Open** · Does a narrow wall reserve the entire cell or can another piece share the remaining space? Tower mounting remains open.
 
 **Suggested art check** · Use the same ground anchor for both tower heights. Place an enemy on the path immediately behind each tower and check visibility at gameplay zoom.
 
