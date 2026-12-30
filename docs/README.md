@@ -5,8 +5,9 @@
 **Milestone** · Find the core loop  
 **Phase** · Concept exploration, December 29, 2026
 
-- [Spire and expansion](#spire-and-expansion) covers the latest direction.
-- [Discovery](#discovery) is the next decision.
+- [Spire and expansion](#spire-and-expansion) covers the objective and construction economy.
+- [Progression](#progression) covers the next decision about permanent unlocks.
+- [Discovery](#discovery) remains open.
 - [Paper test](#paper-test) proposes a way to compare options.
 
 **Confirmed process** · Discuss one major decision at a time. Keep the workload feasible for one developer creating the art. Implementation requires an explicit go-ahead.
@@ -20,11 +21,21 @@
 - Enemies seek a thin spire rising high into the sky at the top of the map. Its silhouette should keep the objective recognizable as the fortress grows.
 - Begin building around the spire. Extend the fortress outward and use buildings to steer enemies. This gives each placement an immediate defensive purpose.
 - Build out to landmarks that unlock abilities, strengthen existing effects or change how the whole build works. These destinations give players a reason to expand beyond a compact defense.
-- Exclude resource management, supply lines and citizens. Keep attention on placement and its combat consequences.
+- Enemies drop gold. Both walls and towers cost gold, so extending toward a landmark competes with buying firepower. This revises the earlier resource-free direction. Supply lines and citizens remain excluded.
 
 **Provisional** · Autonomous combat, limited vertical growth and compounding choices within a run. The dark fantasy pixel art experiment uses 32×32 pieces on a 32×16 isometric footprint. Check readability before producing a full set.
 
-**Open** · What limits building opportunities? What happens when the last route to the spire closes? Building damage and enemy entry points remain undecided.
+**Open** · How does the player afford the first defense before earning gold? What happens when the last route to the spire closes? Building damage and enemy entry points remain undecided.
+
+## Progression
+
+**Confirmed direction** · Some progress persists between runs, giving players something to carry forward after the spire falls.
+
+**Provisional** · Each landmark offers three ways to specialize the current build. Each option has a corresponding tower that could become available in future runs. The aim is to connect lasting discoveries to the places players reach.
+
+**Next decision** · Should selecting a specialization determine the permanent unlock? Alternatives include a separate blueprint choice or unlocking the whole set on contact. A linked choice gives each specialization a clear identity but may encourage players to weaken a promising run to complete their collection.
+
+**Open** · When the tower first becomes usable, how unlocked towers enter future runs, and what repeat visits offer. Consider shared tower bases and effects to limit the art and balance workload.
 
 ## Discovery
 
