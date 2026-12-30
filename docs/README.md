@@ -6,7 +6,8 @@
 **Phase** · Concept exploration, December 29, 2026
 
 - [Spire and expansion](#spire-and-expansion) covers the objective and construction economy.
-- [Landmarks and breaches](#landmarks-and-breaches) covers the latest direction and the next decision about blocked enemies.
+- [Isometric scale](#isometric-scale) covers the current art experiment and next placement question.
+- [Landmarks and breaches](#landmarks-and-breaches) covers integrated sites and blocked enemies.
 - [Progression](#progression) covers landmark rewards.
 - [Discovery](#discovery) remains open.
 - [Paper test](#paper-test) compares discovery timing.
@@ -24,9 +25,19 @@
 - Build out to landmarks that unlock abilities, strengthen existing effects or change how the whole build works. These destinations give players a reason to expand beyond a compact defense.
 - Enemies drop gold. Both walls and towers cost gold, so extending toward a landmark competes with buying firepower. This revises the earlier resource-free direction. Supply lines and citizens remain excluded.
 
-**Provisional** · Autonomous combat, limited vertical growth and compounding choices within a run. The dark fantasy pixel art experiment uses 32×32 pieces on a 32×16 isometric footprint. Check readability before producing a full set.
+**Provisional** · Autonomous combat, limited vertical growth and compounding choices within a run.
 
 **Open** · How does the player afford the first defense before earning gold? Damage values, repair rules and enemy entry points remain undecided.
+
+## Isometric scale
+
+**Confirmed direction** · Isometric dark fantasy pixel art. Explore a larger scale for more detail before committing to a full asset set.
+
+**Provisional** · Replace the 32×32 experiment with a 64×64 placement template. Working interpretation at 2:1 projection is a 64×32 ground diamond plus up to 32 pixels of vertical rise for a full foundation. Walls and smaller bases may use only part of that area. Tower heights of 64 or 128 pixels are candidates. Whether those heights include the base and projected top is open.
+
+**Next decision** · Does a narrow wall reserve the entire cell or can another piece share the remaining space? Tower mounting remains open.
+
+**Suggested art check** · Use the same ground anchor for both tower heights. Place an enemy on the path immediately behind each tower and check visibility at gameplay zoom.
 
 ## Landmarks and breaches
 
@@ -36,7 +47,7 @@
 
 **Proposed** · If the last connection breaks, leave the landmark in place and suspend its buff. Restore the same buff automatically on reconnection. A permanent tower unlock survives disconnection.
 
-**Next decision** · Which structure should blocked enemies attack? Compare the nearest obstruction, the route requiring the fewest structures to break and the fastest predicted breach including travel and durability. Check whether a player can predict the target before placing the final wall.
+**Open** · Which structure should blocked enemies attack? Compare the nearest obstruction, the route requiring the fewest structures to break and the fastest predicted breach including travel and durability. Check whether a player can predict the target before placing the final wall.
 
 **Known risk** · If players always leave one winding route open, connections may rarely be threatened. Test whether the gold spent on long detours already balances their benefit before adding exceptions.
 
