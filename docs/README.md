@@ -6,7 +6,7 @@
 **Phase** · Concept exploration, December 30, 2026
 
 - [Mazing first](#mazing-first) covers the current priority and movement proposal.
-- [Targeting in crowds](#targeting-in-crowds) covers hit rules and the next firing decision.
+- [Targeting in crowds](#targeting-in-crowds) covers hit rules, targeting priorities and manual aim.
 - [Run pacing](#run-pacing) covers continuous attacks and assault pacing.
 - [Darkness and difficulty](#darkness-and-difficulty) covers enemy count and health scaling.
 - [Spire and expansion](#spire-and-expansion) covers the objective and construction economy.
@@ -40,7 +40,11 @@
 
 **Future checks** · Stack five enemies at one point. A single-target shot should damage only the selected one. A three-hit bolt should hit three distinct enemies once each, even across multiple updates. Repeat at a bend with an enemy outside the line and at accelerated game speed. No implementation or tests yet.
 
-**Next decision** · Should a piercing tower aim at the enemy closest to reaching the spire or prefer a line through more enemies? Compare the value of deliberate corridor placement against automatic crowd targeting.
+**Confirmed targeting** · Towers have configurable target priorities. Exclude automatic searches for the highest hit count or densest cluster. Piercing and area-of-effect towers also support manual aim, leaving the choice of firing line or impact point to the player.
+
+**Proposed** · Start with First (least route distance remaining to the spire) as the default. In manual aim, show the actual firing line for piercing shots or the blast circle for area attacks. Keep the aim until changed or cleared and fire automatically when an enemy enters the marked area. Hold fire when empty. This lets a player set up a choke point once and return to building.
+
+**Next decision** · Is manual aim a standing order or a one-shot override? Test with a lone enemy leaving a bend while a group approaches the designated line. A standing order preserves the setup but can let stragglers through.
 
 ## Run pacing
 
