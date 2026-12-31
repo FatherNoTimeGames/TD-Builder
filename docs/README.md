@@ -7,7 +7,7 @@
 
 - [Mazing first](#mazing-first) covers construction, replacement and paused undo.
 - [Targeting in crowds](#targeting-in-crowds) covers hit rules, targeting priorities and manual aim.
-- [Final assault](#final-assault) covers spire charging and the proposed first victory.
+- [Final assault](#final-assault) covers spire charging, proposed horde milestones and victory.
 - [Run pacing](#run-pacing) covers continuous attacks and assault pacing.
 - [Darkness and difficulty](#darkness-and-difficulty) covers enemy count and health scaling.
 - [Spire and expansion](#spire-and-expansion) covers the objective and construction economy.
@@ -67,7 +67,15 @@
 
 **Working direction** · The spire charges over time and awakens at full charge, triggering the final assault. Reclaiming territory accelerates charging. A compact fortress can reach the finale through survival alone. Expansion trades [higher enemy health](#darkness-and-difficulty) for less time under escalating pressure, but also leaves fewer opportunities to earn gold before the assault.
 
-**Next decision** · If darkness returns, should the bonus track currently held land or the largest area held so far? Try preserving earned charge and adjusting only the rate to current territory. Compare the incentive to defend extensions against the risk of a slower recovery while enemy health stays high. Charge rates and run length remain open.
+**Presentation direction** · Keep charge percentages and a progress bar off the HUD, including on repeat runs. Reconsider only if players cannot read the spire after testing visual cues.
+
+**Provisional milestones** · At 50% and 75% charge, repeat a brief awakening scene with increasing intensity. Each triggers a distinct horde that serves as a miniboss. At full charge the same sequence culminates in the final assault. These thresholds are design values. The repeated pattern lets players anticipate danger while discovering the ending.
+
+**Suggested test** · Reuse one in-engine sequence. Leave a visible change on the spire after each event. Ask whether a returning player recognizes the second warning and can distinguish it from the first without a meter.
+
+**Next decision** · Should milestone hordes replace nearby [regular assaults](#run-pacing) or overlap them? Try replacing the nearest surge and allowing only one major horde at a time so rapid expansion cannot stack events. Check whether the second horde feels distinct using only enemy numbers, health and arrival spacing.
+
+**Open** · If darkness returns, should the bonus track currently held land or the largest area held so far? Try preserving earned charge and adjusting only the rate to current territory. Compare the incentive to defend extensions against the risk of a slower recovery while enemy health stays high. Charge rates and run length remain open.
 
 **Proposed** · At awakening, stop ordinary spawns and send a finite last host down existing routes. Win by clearing it with the spire intact. This preserves the value of the maze and prevents indefinitely rerouting enemies from winning by itself. Test whether different layouts can win and whether players can identify a change worth making after defeat.
 
