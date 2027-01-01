@@ -3,12 +3,13 @@
 ## Status and index
 
 **Milestone** · Find the core loop  
-**Phase** · Concept exploration, December 30, 2026
+**Phase** · Concept exploration, January 1, 2027
 
 - [Learning Godot](learning-godot.md) collects the video queue, chapter links and ten independent practice lessons.
 - [Mazing first](#mazing-first) covers construction, replacement and paused undo.
 - [Targeting in crowds](#targeting-in-crowds) covers hit rules, targeting priorities and manual aim.
 - [Final assault](#final-assault) covers spire charging, proposed horde milestones and victory.
+- [First victory](#first-victory) records the narrative direction and the reveal (spoilers).
 - [Run pacing](#run-pacing) covers continuous attacks and assault pacing.
 - [Darkness and difficulty](#darkness-and-difficulty) covers enemy count and health scaling.
 - [Spire and expansion](#spire-and-expansion) covers the objective and construction economy.
@@ -80,6 +81,22 @@
 
 **Proposed** · At awakening, stop ordinary spawns and send a finite last host down existing routes. Win by clearing it with the spire intact. This preserves the value of the maze and prevents indefinitely rerouting enemies from winning by itself. Test whether different layouts can win and whether players can identify a change worth making after defeat.
 
+The [first victory](#first-victory) reveals what defending the spire has accomplished.
+
+## First victory
+
+**Confirmed direction** · The fortress embraces high fantasy with a whimsical streak. Unicorns and colorful dragons are examples of the tower aesthetic. The player spends the run defending something beautiful. The ending should strongly imply that the player was the invader, leaving the player to reconsider who was defending the world.
+
+**First win sequence**
+
+1. Pull back from the fortress until the entire planet is visible. Reveal other spires across its surface.
+2. Pull back farther to reveal several nearby planets bearing spires of their own.
+3. The planet where the player just won explodes.
+
+**Narrative intent** · Let the change in scale carry the reveal. The enemies’ determination to reach the spire and the escalating [assaults](#final-assault) can take on a second meaning without changing the combat rules.
+
+**Open** · Who sent the spires, why the planet explodes, what the defenders know, the fate of the other worlds and what later victories show. The explosion’s visual style and any earlier clues remain undecided.
+
 ## Run pacing
 
 **Confirmed for exploration** · Ordinary enemies keep arriving between increasingly intense assaults. Quieter stretches give the player room to expand while kills still bring in gold. The player can build during combat and pause freely to plan and place structures.
@@ -113,7 +130,7 @@
 
 ## Isometric scale
 
-**Confirmed direction** · Isometric dark fantasy pixel art. Explore a larger scale for more detail before committing to a full asset set.
+**Confirmed direction** · Isometric dark fantasy pixel art with [whimsical high-fantasy towers](#first-victory). Explore a larger scale for more detail before committing to a full asset set.
 
 **Provisional art study** · One 32×32 ground tile projects to a 64×32 diamond using the current convention. One 8×8 wall piece projects to a 16×8 diamond before adding vertical height. A default straight wall spans the center in one direction and can adapt to connecting neighbors. Pieces are visual subdivisions of one [placement](#mazing-first). Tower heights and final sprite sizes remain open.
 
