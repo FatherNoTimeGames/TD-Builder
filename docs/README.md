@@ -5,6 +5,7 @@
 **Milestone** · Find the core loop  
 **Phase** · Concept exploration, December 30, 2026
 
+- [Learning Godot](learning-godot.md) collects the video queue, chapter links and ten independent practice lessons.
 - [Mazing first](#mazing-first) covers construction, replacement and paused undo.
 - [Targeting in crowds](#targeting-in-crowds) covers hit rules, targeting priorities and manual aim.
 - [Final assault](#final-assault) covers spire charging, proposed horde milestones and victory.
